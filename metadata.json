@@ -1,0 +1,6 @@
+{
+  "name": "심야 편의점 진상 손님",
+  "description": "신분증·쿠폰·영수증의 모순을 찾아 승인·거절하고 시급을 올리는 심야 편의점 판정 웹게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
